@@ -24,4 +24,4 @@ jobs:
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: |
-          python your_script.py
+         python scripts/get_youtube_token.py client_secret.json 
