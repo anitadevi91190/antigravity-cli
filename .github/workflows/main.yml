@@ -19,8 +19,9 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install google-api-python-client google-auth-oauthlib
-name: Run Script
-env:
-        YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-run: 
-          python your_script.py 
+        
+      - name: Run Scrip
+      env:
+         YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+         run:
+          python your_script.py
